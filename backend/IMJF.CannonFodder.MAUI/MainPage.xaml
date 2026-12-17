@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="IMJF.CannonFodder.MAUI.MainPage"
+    Title="Login"
+    Shell.NavBarIsVisible="False"
+    BackgroundImageSource="cannonfodder_background.png">
+
+    <ScrollView>
+        <Border
+            BackgroundColor="#D9B477"
+            Stroke="Black"
+            StrokeThickness="3"
+            WidthRequest="540"
+            HeightRequest="950"
+            StrokeShape="RoundRectangle 15">
+            <VerticalStackLayout
+            WidthRequest="530"
+            VerticalOptions="Center"
+            BackgroundColor="#D9B477">
+
+                <!-- Application Title -->
+                <VerticalStackLayout
+                Spacing="8"
+                HorizontalOptions="Center"
+                Margin="0,30,0,30">
+
+                    <Image
+                Source="cannon_fodder_logo_small.png"
+                HeightRequest="440"
+                WidthRequest="440"
+                Aspect="AspectFill"
+                Background="AntiqueWhite"
+                HorizontalOptions="Center"
+                Margin="0,20,0,10"/>
+
+
+                </VerticalStackLayout>
+
+                <!-- Login Form -->
+                <VerticalStackLayout Spacing="8">
+
+                    <Label
+                    Text="Username"
+                    TextColor="Black"
+                    WidthRequest="440"
+                    FontAttributes="Bold" />
+
+                    <Entry
+                    x:Name="UsernameEntry"
+                    Placeholder="Enter your username"
+                    PlaceholderColor="DarkSlateGray"
+                    TextColor="Black"
+                    BackgroundColor="AntiqueWhite"
+                    HeightRequest="55"
+                    WidthRequest="440"
+                    Margin="0,0,0,15" />
+
+                    <Label
+                    Text="Password"
+                    TextColor="Black"
+                    WidthRequest="440"
+                    FontAttributes="Bold" />
+
+                    <Entry
+                    x:Name="PasswordEntry"
+                    Placeholder="Enter your password"
+                    PlaceholderColor="DarkSlateGray"
+                    TextColor="Black"
+                    BackgroundColor="AntiqueWhite"
+                    IsPassword="True"
+                    HeightRequest="55"
+                    WidthRequest="440"/>
+
+                </VerticalStackLayout>
+
+                <!-- Login Button -->
+                <Button
+                Text="LOGIN"
+                FontSize="16"
+                FontAttributes="Bold"
+                TextColor="White"
+                BackgroundColor="#8b572a"
+                BorderColor="Black"
+                BorderWidth="2"
+                CornerRadius="12"
+                HeightRequest="55"
+                WidthRequest="440"
+                Margin="0,15,0,50"
+                Clicked="LoginButton_Clicked" />
+
+                <!-- Create Account -->
+                <VerticalStackLayout
+                Spacing="5"
+                HorizontalOptions="Center">
+
+                    <Label
+                    Text="New recruit?"
+                    TextColor="Black"
+                    FontAttributes="Bold"
+                    WidthRequest="440"/>
+
+                    <Button
+                    Text="Create Account"
+                    BackgroundColor="#8b572a"
+                    TextColor="AntiqueWhite"
+                    BorderColor="Black"
+                    BorderWidth="2"
+                    FontAttributes="Bold"
+                    WidthRequest="440"
+                    Margin="0,0,0,50"
+                    Clicked="CreateAccountButton_Clicked" />
+
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+        </Border>
+    </ScrollView>
+
+</ContentPage>

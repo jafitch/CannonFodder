@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="IMJF.CannonFodder.API.Test/IMJF.CannonFodder.API.Test.csproj" Id="ab782c17-45ad-4399-977c-6ab89d4a8570" />
+  <Project Path="IMJF.CannonFodder.API/IMJF.CannonFodder.API.csproj" Id="18784b74-4d09-429f-b41b-c68bcdf119a8" />
+  <Project Path="IMJF.CannonFodder.BL.Models.Test/IMJF.CannonFodder.BL.Models.Test.csproj" Id="4e4e24ec-6deb-4c41-aaea-da0576463399" />
+  <Project Path="IMJF.CannonFodder.BL.Models/IMJF.CannonFodder.BL.Models.csproj" />
+  <Project Path="IMJF.CannonFodder.BL.Test/IMJF.CannonFodder.BL.Test.csproj" Id="5834d741-24ff-488a-869b-67a057719bd9" />
+  <Project Path="IMJF.CannonFodder.BL/IMJF.CannonFodder.BL.csproj" />
+  <Project Path="IMJF.CannonFodder.ConsoleUI/IMJF.CannonFodder.ConsoleUI.csproj" Id="693832e8-128c-4f1a-a166-b2886ec545b4" />
+  <Project Path="IMJF.CannonFodder.MAUI/IMJF.CannonFodder.MAUI.csproj" Id="100474d9-b811-41f5-b8aa-10a4e1e82912">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="IMJF.CannonFodder.MigrationHandler/IMJF.CannonFodder.MigrationHandler.csproj" />
+  <Project Path="IMJF.CannonFodder.PL.Test/IMJF.CannonFodder.PL.Test.csproj" />
+  <Project Path="IMJF.CannonFodder.PL/IMJF.CannonFodder.PL.csproj" />
+  <Project Path="IMJF.Utility.Reporting/IMJF.Utility.Reporting.csproj" Id="b28170e6-5d2c-4e7e-8727-993502531054" />
+  <Project Path="IMJF.Utility/IMJF.Utility.csproj" Id="8a689371-1d5e-443a-8af3-020849367b4c" />
+</Solution>

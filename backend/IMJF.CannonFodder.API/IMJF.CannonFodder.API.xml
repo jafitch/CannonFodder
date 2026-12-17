@@ -1,0 +1,225 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>IMJF.CannonFodder.API</name>
+    </assembly>
+    <members>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GameController.GetJoinableGames(System.Nullable{System.Guid})">
+            <summary>
+            Get list of joinable games
+            </summary>
+            <param name="userId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GameController.CreateGame(IMJF.CannonFodder.API.Controllers.CreateGameRequest)">
+            <summary>
+            create a new game
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GameController.CreateComputerGame(IMJF.CannonFodder.API.Controllers.CreateGameRequest)">
+            <summary>
+            create a game against the computer
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GameController.JoinGame(IMJF.CannonFodder.API.Controllers.JoinGameRequest)">
+            <summary>
+            Joining a game
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GameController.ForfeitGame(IMJF.CannonFodder.API.Controllers.ForfeitGameRequest)">
+            <summary>
+            forfeiting a game
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GameController.GetHistory(System.Guid)">
+            <summary>
+            Get History for users
+            </summary>
+            <param name="userId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GenericController`3.Get">
+            <summary>
+            Get all the entities
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GenericController`3.Get(System.Guid)">
+            <summary>
+            Get an entity based on the primary key or id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GenericController`3.Post(`0,System.Boolean)">
+            <summary>
+            Insert an entity
+            </summary>
+            <param name="entity">Entity to be inserted</param>
+            <param name="rollback">Rollback indicator</param>
+            <returns>New Guid Id</returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GenericController`3.Put(System.Guid,`0,System.Boolean)">
+            <summary>
+            Updated an Entity
+            </summary>
+            <param name="id"></param>
+            <param name="entity"></param>
+            <param name="rollback"></param>
+            <returns>Rows affected</returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.GenericController`3.Delete(System.Guid,System.Boolean)">
+            <summary>
+            Delete an entity
+            </summary>
+            <param name="id"></param>
+            <param name="rollback"></param>
+            <returns>Rows affected</returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.MoveController.FireShot(IMJF.CannonFodder.API.Controllers.FireShotRequest)">
+            <summary>
+            adding an attack
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.MoveController.GetMovesByGame(System.Guid)">
+            <summary>
+            getting all moves based on game
+            </summary>
+            <param name="gameId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.MoveController.ComputerTurn(System.Guid)">
+            <summary>
+            added a computer turn based on gameid
+            </summary>
+            <param name="gameId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ReportsController.GenerateFullReport">
+            <summary>
+            Generates a comprehensive report from all managers (Excel and PDF)
+            </summary>
+            <returns>Report data for all sheets</returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ReportsController.GenerateGameReport(System.String)">
+            <summary>
+            Generates a game-only report (optional gameState filter)
+            </summary>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ReportsController.GenerateUserReport">
+            <summary>
+            Generates a users-only report
+            </summary>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ReportsController.GenerateShipReport">
+            <summary>
+            Generates a ships-only report
+            </summary>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ReportsController.GenerateMoveReport">
+            <summary>
+            Generates a moves-only report
+            </summary>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ReportsController.GenerateShipTypeReport">
+            <summary>
+            Generates a ship types-only report
+            </summary>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ReportsController.GenerateShipCoordinateReport">
+            <summary>
+            Generates a ship coordinates-only report
+            </summary>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ReportsController.GenerateFullReportDownload">
+            <summary>
+            Downloads the full comprehensive report as a multi-sheet Excel file
+            </summary>
+            <returns>Excel file (.xlsx) with all reports as separate sheets</returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ShipController.GetFleet(System.Guid,System.Guid)">
+            <summary>
+            getting fleet information based on game and user
+            </summary>
+            <param name="gameId"></param>
+            <param name="userId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IMJF.CannonFodder.API.Controllers.ShipController.GetFleetStatus(System.Guid)">
+            <summary>
+            getting ship status for a specific game
+            </summary>
+            <param name="gameId"></param>
+            <returns></returns>
+        </member>
+        <member name="T:IMJF.CannonFodder.API.Helpers.AppSettings">
+            <summary>
+            Appsettings
+            </summary>
+        </member>
+        <member name="P:IMJF.CannonFodder.API.Helpers.AppSettings.Secret">
+            <summary>
+            Secret
+            </summary>
+        </member>
+        <member name="T:IMJF.CannonFodder.API.Services.IUserService">
+            <summary>
+            IUserService
+            </summary>
+        </member>
+        <member name="M:Microsoft.AspNetCore.OpenApi.Generated.DocumentationCommentIdHelper.CreateDocumentationId(System.Type)">
+            <summary>
+            Generates a documentation comment ID for a type.
+            Example: T:Namespace.Outer+Inner`1 becomes T:Namespace.Outer.Inner`1
+            </summary>
+        </member>
+        <member name="M:Microsoft.AspNetCore.OpenApi.Generated.DocumentationCommentIdHelper.CreateDocumentationId(System.Reflection.PropertyInfo)">
+            <summary>
+            Generates a documentation comment ID for a property.
+            Example: P:Namespace.ContainingType.PropertyName or for an indexer P:Namespace.ContainingType.Item(System.Int32)
+            </summary>
+        </member>
+        <member name="M:Microsoft.AspNetCore.OpenApi.Generated.DocumentationCommentIdHelper.CreateDocumentationId(System.Type,System.String)">
+            <summary>
+            Generates a documentation comment ID for a property given its container type and property name.
+            Example: P:Namespace.ContainingType.PropertyName
+            </summary>
+        </member>
+        <member name="M:Microsoft.AspNetCore.OpenApi.Generated.DocumentationCommentIdHelper.CreateDocumentationId(System.Reflection.MethodInfo)">
+            <summary>
+            Generates a documentation comment ID for a method (or constructor).
+            For example:
+              M:Namespace.ContainingType.MethodName(ParamType1,ParamType2)~ReturnType
+              M:Namespace.ContainingType.#ctor(ParamType)
+            </summary>
+        </member>
+        <member name="M:Microsoft.AspNetCore.OpenApi.Generated.DocumentationCommentIdHelper.GetTypeDocId(System.Type,System.Boolean,System.Boolean)">
+            <summary>
+            Generates a documentation ID string for a type.
+            This method handles nested types (replacing '+' with '.'),
+            generic types, arrays, pointers, by-ref types, and generic parameters.
+            The <paramref name="includeGenericArguments"/> flag controls whether
+            constructed generic type arguments are emitted, while <paramref name="omitGenericArity"/>
+            controls whether the generic arity marker (e.g. "`1") is appended.
+            </summary>
+        </member>
+        <member name="M:Microsoft.AspNetCore.OpenApi.Generated.DocumentationCommentIdHelper.NormalizeDocId(System.String)">
+            <summary>
+            Normalizes a documentation comment ID to match the compiler-style format.
+            Strips the return type suffix for ordinary methods but retains it for conversion operators.
+            </summary>
+            <param name="docId">The documentation comment ID to normalize.</param>
+            <returns>The normalized documentation comment ID.</returns>
+        </member>
+    </members>
+</doc>

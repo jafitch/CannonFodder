@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="IMJF.CannonFodder.MAUI.GameLobbyPage"
+    Title="Game Lobby"
+    BackgroundImageSource="cannonfodder_background.png"
+    Shell.NavBarIsVisible="False">
+
+    <ScrollView>
+
+        <Border
+            BackgroundColor="#D9B477"
+            Stroke="Black"
+            StrokeThickness="3"
+            WidthRequest="540"
+            HeightRequest="950"
+            StrokeShape="RoundRectangle 15">
+
+            <VerticalStackLayout
+            Padding="25"
+            Spacing="20">
+
+                <Label
+                Text="BATTLE LOBBY"
+                FontSize="28"
+                FontAttributes="Bold"
+                TextColor="#21170D"
+                HorizontalOptions="Center"
+                Margin="0,15,0,10"/>
+
+                <!-- Create Game -->
+
+                <Border
+                BackgroundColor="#F2D9A5"
+                Stroke="#49351F"
+                StrokeThickness="2"
+                Padding="20"
+                StrokeShape="RoundRectangle 15">
+
+                    <VerticalStackLayout Spacing="12">
+
+                        <Label
+                        Text="Start a New Battle"
+                        FontSize="21"
+                        FontAttributes="Bold"
+                        TextColor="#21170D"
+                        HorizontalOptions="Center"/>
+
+                        <Label
+                        Text="Create a game and wait for another player to join."
+                        TextColor="#49351F"
+                        HorizontalTextAlignment="Center"/>
+
+                        <Button
+                        x:Name="CreateGameButton"
+                        Text="CREATE GAME"
+                        BackgroundColor="#8b572a"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        Clicked="CreateGameButton_Clicked"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+                <!-- Available Games -->
+
+                <Label
+                Text="AVAILABLE GAMES"
+                FontSize="21"
+                FontAttributes="Bold"
+                TextColor="#21170D"
+                HorizontalOptions="Center"
+                Margin="0,10,0,0"/>
+
+                <Button
+                Text="REFRESH GAMES"
+                BackgroundColor="#A87537"
+                TextColor="#21170D"
+                Clicked="RefreshGamesButton_Clicked"/>
+
+                <VerticalStackLayout
+                x:Name="AvailableGamesLayout"
+                Spacing="12">
+
+                    <Label
+                    Text="No games loaded yet."
+                    TextColor="#49351F"
+                    HorizontalOptions="Center"/>
+
+                </VerticalStackLayout>
+
+                <Button
+                Text="BACK"
+                BackgroundColor="Transparent"
+                TextColor="#21170D"
+                FontAttributes="Bold"
+                Clicked="BackButton_Clicked"/>
+
+            </VerticalStackLayout>
+        </Border>
+    </ScrollView>
+
+</ContentPage>

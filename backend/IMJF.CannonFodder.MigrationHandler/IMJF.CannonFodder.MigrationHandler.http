@@ -1,0 +1,6 @@
+@IMJF.CannonFodder.MigrationHandler_HostAddress = http://localhost:5050
+
+GET {{IMJF.CannonFodder.MigrationHandler_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

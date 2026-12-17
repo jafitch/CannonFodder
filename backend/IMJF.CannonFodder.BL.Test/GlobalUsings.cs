@@ -1,0 +1,9 @@
+﻿global using Microsoft.VisualStudio.TestTools.UnitTesting;
+global using IMJF.CannonFodder.BL;
+global using IMJF.CannonFodder.BL.Models;
+global using Microsoft.EntityFrameworkCore.Storage;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.EntityFrameworkCore;
+global using IMJF.CannonFodder.PL.Data;
+global using IMJF.CannonFodder.PL.Entities;
+global using Microsoft.Extensions.Logging;

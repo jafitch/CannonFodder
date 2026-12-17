@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="IMJF.CannonFodder.MAUI.CreateUserPage"
+    Shell.NavBarIsVisible="False"
+    Title="Create Account"
+    BackgroundImageSource="cannonfodder_background.png">
+
+    <ScrollView>
+
+        <Border
+            BackgroundColor="#D9B477"
+            Stroke="Black"
+            StrokeThickness="3"
+            WidthRequest="540"
+            HeightRequest="650"
+            StrokeShape="RoundRectangle 15">
+            <VerticalStackLayout
+                Padding="30"
+                Spacing="18"
+                VerticalOptions="Center"
+                BackgroundColor="#D9B477"
+                WidthRequest="530">
+
+                <!-- Page Header -->
+
+                <VerticalStackLayout
+                    Spacing="8"
+                    HorizontalOptions="Center"
+                    Margin="0,20,0,15">
+
+                    <Label
+                        Text="Create Account"
+                        FontSize="28"
+                        FontAttributes="Bold"
+                        TextColor="Black"
+                        HorizontalOptions="Center"/>
+
+                    <Label
+                        Text="Join the battle, Commander!"
+                        FontSize="16"
+                        TextColor="Black"
+                        HorizontalOptions="Center"/>
+
+                </VerticalStackLayout>
+
+                <!-- Username -->
+
+                <VerticalStackLayout Spacing="6">
+
+                    <Label
+                        Text="Username"
+                        FontAttributes="Bold"
+                        TextColor="Black"
+                        FontSize="16"/>
+
+                    <Entry
+                        x:Name="UsernameEntry"
+                        Placeholder="Choose a username"
+                        TextColor="Black"
+                        PlaceholderColor="DarkSlateGray"
+                        BackgroundColor="White"
+                        HeightRequest="55"/>
+
+                </VerticalStackLayout>
+
+                <!-- Password -->
+
+                <VerticalStackLayout Spacing="6">
+
+                    <Label
+                        Text="Password"
+                        FontAttributes="Bold"
+                        TextColor="Black"
+                        FontSize="16"/>
+
+                    <Entry
+                        x:Name="PasswordEntry"
+                        Placeholder="Create a password"
+                        IsPassword="True"
+                        TextColor="Black"
+                        PlaceholderColor="DarkSlateGray"
+                        BackgroundColor="White"
+                        HeightRequest="55"/>
+
+                </VerticalStackLayout>
+
+                <!-- Confirm Password -->
+
+                <VerticalStackLayout Spacing="6">
+
+                    <Label
+                        Text="Confirm Password"
+                        FontAttributes="Bold"
+                        TextColor="Black"
+                        FontSize="16"/>
+
+                    <Entry
+                        x:Name="ConfirmPasswordEntry"
+                        Placeholder="Confirm your password"
+                        IsPassword="True"
+                        TextColor="Black"
+                        PlaceholderColor="DarkSlateGray"
+                        BackgroundColor="White"
+                        HeightRequest="55"/>
+
+                </VerticalStackLayout>
+
+                <!-- Create Account Button -->
+
+                <Button
+                    Text="Create Account"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    TextColor="White"
+                    BackgroundColor="#8b572a"
+                    BorderColor="Black"
+                    BorderWidth="2"
+                    CornerRadius="10"
+                    HeightRequest="55"
+                    Margin="0,15,0,0"
+                    Clicked="CreateAccountButton_Clicked"/>
+
+                <!-- Return to Login -->
+
+                <Button
+                    Text="Back to Login"
+                    FontSize="16"
+                    FontAttributes="Bold"
+                    TextColor="White"
+                    BackgroundColor="DimGray"
+                    HeightRequest="50"
+                    Clicked="BackToLoginButton_Clicked"/>
+
+            </VerticalStackLayout>
+            </Border>
+        </ScrollView>
+
+
+</ContentPage>

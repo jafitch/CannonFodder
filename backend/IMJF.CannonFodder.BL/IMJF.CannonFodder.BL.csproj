@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IMJF.CannonFodder.BL.Models\IMJF.CannonFodder.BL.Models.csproj" />
+    <ProjectReference Include="..\IMJF.CannonFodder.PL\IMJF.CannonFodder.PL.csproj" />
+  </ItemGroup>
+
+</Project>

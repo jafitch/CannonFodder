@@ -1,0 +1,9 @@
+﻿global using IMJF.CannonFodder.PL.Data;
+global using IMJF.CannonFodder.PL.Entities;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Storage;
+global using Microsoft.Extensions.Logging;
+global using System.Linq.Expressions;
+global using IMJF.CannonFodder.BL.Models;
+global using System.Security.Cryptography;
+global using System.Text;

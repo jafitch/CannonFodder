@@ -1,0 +1,10 @@
+﻿using Foundation;
+
+namespace IMJF.CannonFodder.MAUI
+{
+    [Register("AppDelegate")]
+    public class AppDelegate : MauiUIApplicationDelegate
+    {
+        protected override MauiApp CreateMauiApp() => MauiProgram.CreateMauiApp();
+    }
+}

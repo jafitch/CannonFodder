@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="IMJF.CannonFodder.MAUI.GameModePage"
+    Title="Choose Game Mode"
+    BackgroundImageSource="cannonfodder_background.png"
+    Shell.NavBarIsVisible="False">
+
+    <!-- CUSTOMIZABLE STYLING -->
+    <ContentPage.Resources>
+
+        <Color x:Key="PageBackground">#D9B477</Color>
+        <Color x:Key="PrimaryText">#21170D</Color>
+        <Color x:Key="SecondaryText">#49351F</Color>
+        <Color x:Key="OptionBackground">#F2D9A5</Color>
+        <Color x:Key="OptionBorder">#49351F</Color>
+        <Color x:Key="SelectedOption">#A87537</Color>
+        <Color x:Key="ButtonBackground">#A87537</Color>
+        <Color x:Key="ButtonText">#21170D</Color>
+
+    </ContentPage.Resources>
+
+    <ScrollView>
+
+        <Border
+            BackgroundColor="#D9B477"
+            Stroke="Black"
+            StrokeThickness="3"
+            WidthRequest="540"
+            HeightRequest="750"
+            StrokeShape="RoundRectangle 15">
+
+            <VerticalStackLayout
+            Padding="25"
+            Spacing="20"
+            WidthRequest="530"
+            VerticalOptions="Center"
+            BackgroundColor="{StaticResource PageBackground}">
+
+                <!-- Header -->
+
+                <VerticalStackLayout
+                Spacing="8"
+                HorizontalOptions="Center"
+                Margin="0,20,0,20">
+
+                    <Label
+                    Text="CHOOSE YOUR GAME MODE"
+                    FontSize="25"
+                    FontAttributes="Bold"
+                    TextColor="{StaticResource PrimaryText}"
+                    HorizontalTextAlignment="Center"/>
+
+                    <Label
+                    Text="How would you like to play?"
+                    FontSize="16"
+                    TextColor="{StaticResource SecondaryText}"
+                    HorizontalOptions="Center"/>
+
+                </VerticalStackLayout>
+
+                <!-- Player vs Player -->
+
+                <Border
+                x:Name="PlayerOption"
+                BackgroundColor="{StaticResource OptionBackground}"
+                Stroke="{StaticResource OptionBorder}"
+                StrokeThickness="2"
+                Padding="20"
+                StrokeShape="RoundRectangle 15">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer
+                        Tapped="PlayerOption_Tapped"/>
+                    </Border.GestureRecognizers>
+
+                    <VerticalStackLayout
+                    Spacing="12"
+                    HorizontalOptions="Center">
+
+                        <Label
+                        Text="⚔️"
+                        FontSize="45"
+                        HorizontalOptions="Center"/>
+
+                        <Label
+                        Text="PLAYER VS PLAYER"
+                        FontSize="21"
+                        FontAttributes="Bold"
+                        TextColor="{StaticResource PrimaryText}"
+                        HorizontalOptions="Center"/>
+
+                        <Label
+                        Text="Challenge another player in an exciting battle."
+                        FontSize="14"
+                        TextColor="{StaticResource SecondaryText}"
+                        HorizontalTextAlignment="Center"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+                <!-- Player vs Computer -->
+
+                <Border
+                x:Name="ComputerOption"
+                BackgroundColor="{StaticResource OptionBackground}"
+                Stroke="{StaticResource OptionBorder}"
+                StrokeThickness="2"
+                Padding="20"
+                StrokeShape="RoundRectangle 15">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer
+                        Tapped="ComputerOption_Tapped"/>
+                    </Border.GestureRecognizers>
+
+                    <VerticalStackLayout
+                    Spacing="12"
+                    HorizontalOptions="Center">
+
+                        <Label
+                        Text="🤖"
+                        FontSize="45"
+                        HorizontalOptions="Center"/>
+
+                        <Label
+                        Text="PLAYER VS COMPUTER"
+                        FontSize="21"
+                        FontAttributes="Bold"
+                        TextColor="{StaticResource PrimaryText}"
+                        HorizontalOptions="Center"/>
+
+                        <Label
+                        Text="Test your strategy against a computer opponent."
+                        FontSize="14"
+                        TextColor="{StaticResource SecondaryText}"
+                        HorizontalTextAlignment="Center"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+                <!-- Continue Button -->
+
+                <Button
+                x:Name="ContinueButton"
+                Text="CONTINUE"
+                FontSize="18"
+                FontAttributes="Bold"
+                TextColor="{StaticResource ButtonText}"
+                BackgroundColor="{StaticResource ButtonBackground}"
+                BorderColor="{StaticResource OptionBorder}"
+                BorderWidth="2"
+                CornerRadius="10"
+                HeightRequest="55"
+                Margin="0,15,0,0"
+                Clicked="ContinueButton_Clicked"/>
+
+                <!-- Back Button -->
+
+                <Button
+                Text="BACK"
+                BackgroundColor="Transparent"
+                TextColor="{StaticResource PrimaryText}"
+                FontAttributes="Bold"
+                Clicked="BackButton_Clicked"/>
+
+            </VerticalStackLayout>
+        </Border>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,9 @@
+﻿global using Microsoft.Extensions.Hosting;
+global using Newtonsoft.Json;
+global using Newtonsoft.Json.Linq;
+global using System.Diagnostics;
+global using System.Reflection;
+global using Microsoft.AspNetCore.Mvc.Testing;
+global using IMJF.CannonFodder.BL.Models;
+global using System.Net;
+global using System.Net.Http.Headers;

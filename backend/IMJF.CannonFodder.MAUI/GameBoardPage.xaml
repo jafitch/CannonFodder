@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="IMJF.CannonFodder.MAUI.GameboardPage"
+    Title="Fleet Placement"
+    Shell.NavBarIsVisible="False"
+    BackgroundImageSource="cannonfodder_background.png">
+
+    <ContentPage.Resources>
+        <Color x:Key="PageBackground">#D9B477</Color>
+        <Color x:Key="PrimaryText">#111827</Color>
+        <Color x:Key="SecondaryText">#64748B</Color>
+        <Color x:Key="GridLine">#BFFFFFFF</Color>
+        <Color x:Key="ButtonBackground">#111827</Color>
+        <Color x:Key="ButtonText">#FFFFFF</Color>
+    </ContentPage.Resources>
+
+    <Border
+    BackgroundColor="#D9B477"
+    Stroke="Black"
+    StrokeThickness="3"
+    WidthRequest="900"
+    StrokeShape="RoundRectangle 15">
+
+        <Grid
+        BackgroundColor="#D9B477"
+        WidthRequest="800"
+        RowDefinitions="Auto,*,Auto">
+
+            <!-- Header -->
+            <Grid
+            Grid.Row="0"
+            Padding="15"
+            BackgroundColor="#D9B477">
+
+                <Label
+                Text="FLEET PLACEMENT"
+                FontSize="36"
+                FontAttributes="Bold"
+                FontFamily="Georgia"
+                TextColor="{StaticResource PrimaryText}"
+                HorizontalOptions="Center"/>
+            </Grid>
+
+            <!-- Main Content -->
+            <ScrollView
+            Grid.Row="1"
+            HorizontalScrollBarVisibility="Always"
+            VerticalScrollBarVisibility="Always">
+
+                <VerticalStackLayout
+                Spacing="12"
+                Padding="10,12">
+
+                    <!-- Ship Controls -->
+                    <Grid
+                    WidthRequest="700"
+                    ColumnDefinitions="*,*"
+                    ColumnSpacing="12"
+                    HorizontalOptions="Center">
+
+                        <VerticalStackLayout Spacing="5">
+                            <Label
+                            Text="SELECT A SHIP TO PLACE"
+                            FontSize="11"
+                            FontAttributes="Bold"
+                            TextColor="Black"/>
+
+                            <Picker
+                            x:Name="ShipPicker"
+                            Title="Choose a ship"
+                            ItemDisplayBinding="{Binding Name}"
+                            BackgroundColor="White"/>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout
+                        Grid.Column="1"
+                        Spacing="5">
+
+                            <Label
+                            Text="ORIENTATION"
+                            FontSize="11"
+                            FontAttributes="Bold"
+                            TextColor="Black"/>
+
+                            <Picker
+                            x:Name="OrientationPicker"
+                            Title="Choose orientation"
+                            BackgroundColor="White"/>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <!-- Fleet Status -->
+                    <Label
+                    x:Name="FleetStatusLabel"
+                    Text="Ships placed: 0/5"
+                    FontSize="12"
+                    FontAttributes="Bold"
+                    TextColor="Black"
+                    HorizontalOptions="Center"/>
+
+                    <!-- Ocean Board -->
+                    <Grid
+                    WidthRequest="700"
+                    HeightRequest="700"
+                    HorizontalOptions="Center">
+
+                        <Image
+                        Source="ocean_background.png"
+                        Aspect="AspectFill"
+                        WidthRequest="700"
+                        HeightRequest="700"/>
+
+                        <!-- Ship Artwork Layer -->
+                        <Grid
+                        x:Name="PlacementShipGrid"
+                        WidthRequest="700"
+                        HeightRequest="700"
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center"
+                        RowSpacing="0"
+                        ColumnSpacing="0"
+                        InputTransparent="True"/>
+
+                        <!-- Interactive Board -->
+                        <Grid
+                        x:Name="GameBoardGrid"
+                        WidthRequest="700"
+                        HeightRequest="700"
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center"
+                        RowSpacing="0"
+                        ColumnSpacing="0"/>
+                    </Grid>
+
+                </VerticalStackLayout>
+            </ScrollView>
+
+            <!-- Submit Fleet -->
+            <Button
+            x:Name="FleetSubmitButton"
+            Grid.Row="2"
+            Text="SUBMIT FLEET &amp; CONTINUE"
+            Margin="12,8"
+            HeightRequest="48"
+            FontSize="12"
+            FontAttributes="Bold"
+            BackgroundColor="{StaticResource ButtonBackground}"
+            TextColor="{StaticResource ButtonText}"
+            CornerRadius="4"
+            Clicked="FleetSubmitButton_Clicked"/>
+
+        </Grid>
+    </Border>
+</ContentPage>
